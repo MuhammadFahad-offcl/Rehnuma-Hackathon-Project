@@ -1,5 +1,7 @@
 # Rehnuma — a sourced university plan for Pakistani students
 
+[![CI](https://github.com/MuhammadFahad-offcl/Rehnuma-Hackathon-Project/actions/workflows/ci.yml/badge.svg)](https://github.com/MuhammadFahad-offcl/Rehnuma-Hackathon-Project/actions/workflows/ci.yml)
+
 A student enters matric/inter marks, group, budget and home city. Rehnuma returns a plan:
 which universities are **Safe / Target / Reach**, what the whole degree costs, which
 scholarships to check and which deadlines are next — with a source and a date next to every number.
