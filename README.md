@@ -14,6 +14,8 @@ The AI mentor only explains a plan that is already calculated, and it cannot typ
 > ("Demo University … (FIXTURE)"). The app says so on screen and `python validate_data.py --strict`
 > fails until the verified dataset is added. See [docs/DATA.md](docs/DATA.md).
 
+![Rehnuma landing page](docs/screenshots/landing.jpg)
+
 ## Two folders, two deployments
 
 ```text
